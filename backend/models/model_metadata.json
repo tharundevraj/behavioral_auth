@@ -1,0 +1,23 @@
+{
+  "model_type": "RandomForestClassifier",
+  "n_estimators": 200,
+  "max_depth": 12,
+  "features": [
+    "dwell_time",
+    "flight_time",
+    "typing_speed",
+    "key_hold_time",
+    "typing_rhythm",
+    "mouse_speed",
+    "mouse_acceleration",
+    "click_frequency",
+    "scroll_frequency",
+    "movement_pattern"
+  ],
+  "metrics": {
+    "accuracy": 0.993,
+    "precision": 0.9861932938856016,
+    "recall": 1.0,
+    "f1": 0.9930486593843099
+  }
+}
